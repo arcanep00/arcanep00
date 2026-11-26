@@ -12,12 +12,8 @@ I am working on its features, user experience, and the engineering behind it.
 
 ### Tech Stack
 
-Python • Django • Django REST Framework • Supabase • React • Vercel • FastAPI  
-PostgreSQL • Redis • Docker • Git • GitHub • Resend • Cloudflare • Google cloud
+Python • Django • Django REST Framework • Supabase • React • Vercel • FastAPI • PostgreSQL • Redis • Docker • Git • GitHub • Resend • Cloudflare • Google cloud
 
 ### Connect
 
-💻 [Product](https://www.typezara.com/)  
-📧 [Email](mailto:panabhi8456@gmail.com)  
-💼 [LinkedIn](https://linkedin.com/in/abhinav-pandey-115974379)  
-🌐 [Portfolio](https://my-portfolio-mu-amber-43.vercel.app/)
+💻 [Product](https://www.typezara.com/) 📧 [Email](mailto:panabhi8456@gmail.com) 💼 [LinkedIn](https://linkedin.com/in/abhinav-pandey-115974379) 🌐 [Portfolio](https://my-portfolio-mu-amber-43.vercel.app/)
