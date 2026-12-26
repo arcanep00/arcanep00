@@ -1,6 +1,6 @@
 # Hey There 👋                                                                                                [![TypeZara English 60 WPM (68 WPM · 99% acc)](https://img.shields.io/badge/TypeZara-English%2060%20WPM-CD7F32?style=for-the-badge)](https://www.typezara.com/verify/badge/fc7e86d2-b7a1-433d-b3f4-337764e7d0e8)
 
-I'm **Abhinav Pandey**, a Computer Science student specializing in AI and a Software Intern at Etelligens Technologies.
+I'm **Abhinav Pandey**, a Computer Science student.
 
 I built backend systems and APIs, mainly with Python. I'm currently focused on learning system design, DevOps, and cloud technologies, while exploring AI-powered applications.
 
